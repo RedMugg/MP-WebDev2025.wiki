@@ -20,7 +20,7 @@ Tijdens ht feedback gesprek met Yuri hebben wij de volgende punten als feedback 
 
 ### Kunstenaars & content
 #### 3 ideeën die er op moeten:
-* Het werkt zelf
+* Het werk zelf
 * Kunstenaar die het maakt 
 * En de oefening waarmee je het na kan maken
 
