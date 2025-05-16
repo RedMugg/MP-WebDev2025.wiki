@@ -38,3 +38,5 @@ Tijdens ht feedback gesprek met Yuri hebben wij de volgende punten als feedback 
 * Ga vooral door met het visual onderzoek.
 * Leuk als er ergens iets van innovatie tegenkomen.
 * Probeer zelf ook de proefjes, art work van mining Meisspelling.
+
+Onze volgende meeting is 23 mei om 11:00
