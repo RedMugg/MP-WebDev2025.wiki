@@ -1,6 +1,6 @@
 # Feedback Meeting 1
 ## Feedback op onze eerste ideeën en iteratie
-Tijdens ht feedback gesprek met Yuri hebben wij de volgende punten als feedback ontvangen:
+Tijdens het feedback gesprek met Yuri hebben wij de volgende punten als feedback ontvangen:
 
 ### Ontwerp
 * Meer contrast 
