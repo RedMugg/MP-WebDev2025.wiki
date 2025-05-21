@@ -12,3 +12,6 @@
 - Detailpagina verder uitwerken
 - Werken aan responsive
 - Logo maken
+
+## Wat is er gedaan?
+- 
