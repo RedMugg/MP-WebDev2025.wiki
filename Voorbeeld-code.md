@@ -18,6 +18,29 @@ Bijvoorbeeld:
     transition-duration: .3s;
 }
 ```
+De elementen per stylesheet worden geordend op de volgorde van de html, dus:
+```
+details {
+    grid-area: 3 / 2;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+summary {
+    list-style: none;
+    cursor: pointer;
+    display: list-item;
+
+    font-size: 1.5em;
+    font-weight: 300;
+}
+
+fieldset {
+    border: 0;
+    margin: 0.2em 0;;
+}
+```
 
 
 
