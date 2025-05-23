@@ -41,7 +41,7 @@ fieldset {
     margin: 0.2em 0;;
 }
 ```
-
+Hier is de de detail de buitenste laag, daarbinnen de summary, daaronder de form en daarna de fieldset, etc.
 
 
 # Javascript
