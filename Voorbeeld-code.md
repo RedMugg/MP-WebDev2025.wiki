@@ -6,7 +6,7 @@ Semantische code waar screenreaders op werken en waar makkelijk doorheen getabt 
 - 
 
 # CSS
-CSS is verdeeld in verschillende stylesheets vernoemt naar het deel van het project waar het voor gemaakt is. Al deze stylesheets zijn daarna in een import stylesheet gezet en via de importsheet in de html gezet
+CSS is verdeeld in verschillende stylesheets vernoemt naar het deel van het project waar het voor gemaakt is. Al deze stylesheets zijn daarna in een import stylesheet gezet en via de importsheet in de html gezet.
 
 Voor de CSS classes en id's is gebruik gemaakt van camel case.
 Classes en id's hebben de naam van de functie in de naam voor duidelijkheid en in welk element het zich bevindt.
