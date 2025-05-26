@@ -43,9 +43,10 @@ fieldset {
 ```
 Hier is de de detail de buitenste laag, daarbinnen de summary, daaronder de form en daarna de fieldset, etc.
 
+Verder maken wij gebruik van css nesting waar het nodig is.
 
 # Javascript
-Voor alle variables in javascript word camel case gebruikt
+Voor alle variables in javascript wordt camel case gebruikt
 
 bijvoorbeeld:
 ```
