@@ -13,6 +13,7 @@ Ik heb daarvoor op Pintrest gezocht voor welke style en kleuren ik passend vond.
 Eerst dachten we om het allemaal heel strak en licht te maken, maar dat bleek een beetje te saai en simpel te zijn, vergeleken met de kunst die op de site kwam dus dat pasde niet.
 Toen gingen we kijken naar andere sites en kwamen we op een paas verschillende voorbeelden.
 ![Monopo achtergrond](https://github.com/user-attachments/assets/adb91d07-d856-419d-bf1e-65766a072eaa)
+
 Ik had deze site gevonden van Monopo London en dat vond derest van de groep ook mooi en dat wilde wij toen gebruiken.
 
 Deze bewegende achtergrond vonden wij wel mooi en leek een goeie toevoeging aan de site voor op de achtergrond van de pagina.
