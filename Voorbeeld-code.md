@@ -26,8 +26,34 @@ Bijvoorbeeld:
     transition-duration: .3s;
 }
 ```
-Geef in de stylesheets met kopjes aan waar de onderstaande code voor is.
+Geef in de stylesheets met kopjes aan waar de onderstaande code voor is en 4 regels ruimte tussen de verschillende onderdelen.
+bijvoorbeeld:
 ```
+/* LABEL */
+
+label {
+    padding-right: 0.3em;
+}
+
+.inputLabel {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+
+
+
+/* INPUT */
+
+input {
+    /* appearance: none; */
+    border: 1px solid black;
+}
+
+input:checked {
+    background-color: black;
+}
 
 ```
 
