@@ -29,15 +29,11 @@ De doelgroep is jonge creatieven die willen leren over AI kunst en docenten.
 In dit onderdeel lichten we toe hoe ons ontwerp of product het geformuleerde probleem oplost. We tonen en beargumenteren belangrijke ontwerpbeslissingen.
 
 Concept:
-De site heeft een abstract uiterlijk, net als dat veel van de kunst op de site erg abstract is. 
+Een pagina met een abstract en tegelijk wel strak en overzichtelijk ontwerp. Veel kleuren in gradients met een nadruk op paars en blauw, omdat deze kleuren staan voor creativiteit, waar deze site erg op gericht is.
 
 Belangrijke ontwerpkeuzes:
-
-[Keuze 1] – [Toelichting waarom deze keuze is gemaakt]
-
-[Keuze 2] – [Toelichting waarom deze keuze is gemaakt]
-
-[Keuze 3] – [Toelichting waarom deze keuze is gemaakt]
+- De achtergrond op alle pagina's is een gradient die met de muis van de gebruiker meebeweegt. Dit bewegende effect is een van de vele micro interacties waar de site vol mee zit. 
+- 
 
 Mock-ups / wireframes / prototypen (optioneel):
 [Link of afbeelding van je visuele ontwerp. Denk aan Figma, schetsen, etc.]
