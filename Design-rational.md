@@ -1,6 +1,5 @@
 
-# Design Rationale – [Projectnaam]
-Verantwoording van het ontwerp en technische keuzes binnen het project. Gemaakt door: [Teamnaam]
+# Design Rationale – AI.AI.AI
 
 ## 1. 📩 Debriefing
 In dit gedeelte beschrijven we kort de opdracht, de verwachtingen van de opdrachtgever en de context waarin dit project is ontwikkeld.
