@@ -1,7 +1,7 @@
 
 # Design Rationale – AI.AI.AI
 
-## 1. 📩 Debriefing
+## 1. Debriefing
 In dit gedeelte beschrijven we kort de opdracht, de verwachtingen van de opdrachtgever en de context waarin dit project is ontwikkeld.
 
 Opdrachtgever:
@@ -16,7 +16,7 @@ Randvoorwaarden:
 - Moet dynamisch werken voor minimaal 10 kunstwerken.
 - Presenteren aan de opdrachtgever op 13 juni.
 
-## 2. 🔍 Probleemdefinitie
+## 2. Probleemdefinitie
 Hier formuleren we het probleem of de uitdaging waar dit project een antwoord op biedt.
 
 Probleemstelling:
@@ -25,7 +25,7 @@ Probleemstelling:
 Doelgroep:
 De doelgroep is jonge creatieven die willen leren over AI kunst en docenten.
 
-## 3. 💡 Oplossing (Ontwerpkeuzes)
+## 3. Oplossing (Ontwerpkeuzes)
 In dit onderdeel lichten we toe hoe ons ontwerp of product het geformuleerde probleem oplost. We tonen en beargumenteren belangrijke ontwerpbeslissingen.
 
 Concept:
@@ -42,35 +42,19 @@ Belangrijke ontwerpkeuzes:
 Mock-ups / wireframes / prototypen (optioneel):
 [Link of afbeelding van je visuele ontwerp. Denk aan Figma, schetsen, etc.]
 
-## 4. 🧑‍💻 Uitleg van de code
+## 4. Uitleg van de code
 In dit gedeelte beschrijven we de technische realisatie van het project. Belangrijk is om de opbouw van de code begrijpelijk te maken voor buitenstaanders en teamleden.
 
 Technologieën gebruikt:
+- Wordpress als headless CMS.
+- Liquid - CSS - Javascript.
+- 
 
-[Frameworks / Libraries zoals React, Vue, TailwindCSS, Node.js, etc.]
-
-[API’s of externe diensten]
-
-[Programmeertaal / omgeving]
 
 Structuur van de code:
-
-bash
-Kopiëren
-Bewerken
-/src
-  └── components/
-  └── pages/
-  └── assets/
-  └── utils/
-Belangrijke functies of componenten:
-
 [Component/functie 1] – [Wat doet het? Waarom is het belangrijk?]
 
 [Component/functie 2] – [Eventuele bijzonderheden of uitdagingen]
 
 Bijzondere technische keuzes of uitdagingen:
 [Wat viel op tijdens het bouwen? Wat werkte onverwacht goed of moeilijk?]
-
-## 5. ✅ Conclusie
-[Een korte samenvatting van hoe het ontwerp en de technische uitwerking bijdragen aan het oplossen van het oorspronkelijke probleem.]
