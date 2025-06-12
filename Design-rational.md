@@ -1,6 +1,9 @@
 
 # Design Rationale – AI.AI.AI
 
+![image](https://github.com/user-attachments/assets/a7578025-a873-44e2-832a-af9b04db307c)
+
+
 ## 1. Debriefing
 Voor de opdracht hebben wij voorbeeld code gekregen, waarvan wij de structuur moeten aanhouden en de opbouw, maar niet de stijl zelf.
 Wij moeten een site maken voor jonge creatieven, waarop zij AI kunst kunnnen ontdekken en ermee kunnnen oefenen. 
