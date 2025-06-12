@@ -40,9 +40,11 @@ Een pagina met een abstract en tegelijk wel strak en overzichtelijk ontwerp. Vee
 - De opdrachtgever wilde geen horizontale header en navigatie, dus de keuze is gemaakt om deze verticaal inklapbaar aan de linker zijkant van het scherm te maken.
 
 ### Prototypen/ontwerpen:
-<img width="412" alt="Scherm_afbeelding 2025-05-13 om 14 20 13" src="https://github.com/user-attachments/assets/03ea6cc1-8853-4def-8c43-6091b77e5700" />
+Dit is een moodboard van het kleurenpallet waar wij mee zijn gekomen voor het ontwerp. Een voor light en een voor dark mode. De kleuren zijn afgeleidt van kleuren die creativiteit.
 <img width="412" alt="Scherm_afbeelding 2025-05-13 om 14 20 08" src="https://github.com/user-attachments/assets/70f3769b-7226-4e25-8dc9-89118152062a" />
 <img width="412" alt="Scherm_afbeelding 2025-05-13 om 14 20 01" src="https://github.com/user-attachments/assets/932193e7-cc7f-4aba-abeb-7f5a06a1d3a0" />
+
+Hier is een eerste idee en inspiratie voor de layout van de pagina.
 <img width="1096" alt="Scherm_afbeelding 2025-05-13 om 13 26 14" src="https://github.com/user-attachments/assets/cb06e0d6-9440-4c39-8ad9-e74185849c51" />
 
 
