@@ -62,9 +62,4 @@ Er is voor de views gebruik gemaakt van liquid, om zo dynamisch per kunstwerk en
 
 
 ### Structuur van de code:
-[Component/functie 1] – [Wat doet het? Waarom is het belangrijk?]
 
-[Component/functie 2] – [Eventuele bijzonderheden of uitdagingen]
-
-Bijzondere technische keuzes of uitdagingen:
-[Wat viel op tijdens het bouwen? Wat werkte onverwacht goed of moeilijk?]
