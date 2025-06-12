@@ -42,7 +42,7 @@ Een pagina met een abstract en tegelijk wel strak en overzichtelijk ontwerp. Vee
 - Alle pagina's en interactieve elementen op de pagina's zijn ontworpen om te werken op alle schermformaten. 
 - De opdrachtgever wilde geen horizontale header en navigatie, dus de keuze is gemaakt om deze verticaal inklapbaar aan de linker zijkant van het scherm te maken.
 
-Prototypen/ontwerpen:
+### Prototypen/ontwerpen:
 [Link of afbeelding van je visuele ontwerp. Denk aan Figma, schetsen, etc.]
 
 ## 4. Uitleg van de code
