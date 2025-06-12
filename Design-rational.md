@@ -13,6 +13,8 @@ De opdrachtgever wilt graag dat met CSS print stylesheets het mogelijk is om ges
 ### Opdrachtgever:
 Lectoraat Responsible It, Hogeschool van Amsterdam
 
+Yuri Westplat
+
 ### Opdrachtomschrijving:
 Een site maken waarop AI kunst ontdekt kan worden door jonge creatieven en zei kunnen oefenen met het maken van generative art in verschillende vormen. Ook zal de pagina dienen als een plek waar docenten oefeningen en werk vanaf kunnen halen om te delen met hun studenten.
 
