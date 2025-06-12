@@ -16,17 +16,13 @@ Hogeschool van Amsterdam
 Een site maken waarop AI kunst ontdekt kan worden door jonge creatieven en zei kunnen oefenen met het maken van generative art in verschillende vormen. Ook zal de pagina dienen als een plek waar docenten oefeningen en werk vanaf kunnen halen om te delen met hun studenten.
 
 
-### #Randvoorwaarden:
+### Randvoorwaarden:
 - Wordpress als een headless CMS gebruiken.
 - Moet dynamisch werken voor minimaal 10 kunstwerken.
 - Presenteren aan de opdrachtgever op 13 juni.
 
 
 ## 2. Probleemdefinitie
-Hier formuleren we het probleem of de uitdaging waar dit project een antwoord op biedt.
-
-### Probleemstelling:
-[Wat is het probleem dat opgelost moet worden? Waarom is dit belangrijk voor de doelgroep?]
 
 ### Doelgroep:
 De doelgroep is jonge creatieven die willen leren over AI kunst en docenten.
