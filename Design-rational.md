@@ -1,5 +1,5 @@
 
-# Design Rationale – AI.AI.AI
+# Design Rationale 
 
 ![image](https://github.com/user-attachments/assets/a7578025-a873-44e2-832a-af9b04db307c)
 
