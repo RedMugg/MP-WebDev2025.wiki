@@ -27,8 +27,8 @@ Een site maken waarop AI kunst ontdekt kan worden door jonge creatieven en zei k
 ### Doelgroep:
 De doelgroep is jonge creatieven die willen leren over AI kunst en docenten.
 
-## 3. Oplossing (Ontwerpkeuzes)
-In dit onderdeel lichten we toe hoe ons ontwerp of product het geformuleerde probleem oplost. We tonen en beargumenteren belangrijke ontwerpbeslissingen.
+## 3. Ontwerp
+Hier lichten wij toe wat ons concept is, waarom wij welke ontwerpkeuzes hebben gemaakt, geven wij een overzicht van onze moodboards en prototypen en geven wij aan welke technieken en technologiën wij hebben gebruikt en waarom.
 
 ### Concept:
 Een pagina met een abstract en tegelijk wel strak en overzichtelijk ontwerp. Veel kleuren in gradients met een nadruk op paars en blauw, omdat deze kleuren staan voor creativiteit, waar deze site erg op gericht is.
