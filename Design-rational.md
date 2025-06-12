@@ -2,19 +2,24 @@
 # Design Rationale – AI.AI.AI
 
 ## 1. Debriefing
-In dit gedeelte beschrijven we kort de opdracht, de verwachtingen van de opdrachtgever en de context waarin dit project is ontwikkeld.
+Voor de opdracht hebben wij voorbeeld code gekregen, waarvan wij de structuur moeten aanhouden en de opbouw, maar niet de stijl zelf.
+Wij moeten een site maken voor jonge creatieven, waarop zij AI kunst kunnnen ontdekken en ermee kunnnen oefenen. 
+De opdrachtgever wilt graag dat met CSS print stylesheets het mogelijk is om geselecteerde pagina's uit te printen. 
+
 
 Opdrachtgever:
 Lectoraat Responsible It
+Hogeschool van Amsterdam
 
 Opdrachtomschrijving:
 Een site maken waarop AI kunst ontdekt kan worden door jonge creatieven en zei kunnen oefenen met het maken van generative art in verschillende vormen. Ook zal de pagina dienen als een plek waar docenten oefeningen en werk vanaf kunnen halen om te delen met hun studenten.
 
-Randvoorwaarden:
 
+Randvoorwaarden:
 - Wordpress als een headless CMS gebruiken.
 - Moet dynamisch werken voor minimaal 10 kunstwerken.
 - Presenteren aan de opdrachtgever op 13 juni.
+
 
 ## 2. Probleemdefinitie
 Hier formuleren we het probleem of de uitdaging waar dit project een antwoord op biedt.
@@ -33,7 +38,9 @@ Een pagina met een abstract en tegelijk wel strak en overzichtelijk ontwerp. Vee
 
 Belangrijke ontwerpkeuzes:
 - De achtergrond op alle pagina's is een gradient die met de muis van de gebruiker meebeweegt. Dit bewegende effect is een van de vele micro interacties waar de site vol mee zit. 
-- 
+- Voor de pagina is Atkinson Hyperlegible gebruikt voor het font. Dit font is ontworpen voor optimale leesbaarheid, voor mensen met een slecht zicht of dyslexie.
+- Alle pagina's en interactieve elementen op de pagina's zijn ontworpen om te werken op alle schermformaten. 
+- De opdrachtgever wilde geen horizontale header en navigatie, dus de keuze is gemaakt om deze verticaal inklapbaar aan de linker zijkant van het scherm te maken.
 
 Mock-ups / wireframes / prototypen (optioneel):
 [Link of afbeelding van je visuele ontwerp. Denk aan Figma, schetsen, etc.]
@@ -41,10 +48,14 @@ Mock-ups / wireframes / prototypen (optioneel):
 ## 4. Uitleg van de code
 In dit gedeelte beschrijven we de technische realisatie van het project. Belangrijk is om de opbouw van de code begrijpelijk te maken voor buitenstaanders en teamleden.
 
+Bij de CSS van de pagina zijn er voor verschillende elementen verschillende stylesheets gemaakt. Deze stylesheets zijn verzameld in een import.css waarmee alle styling in de pagina's geimporteerd wordt.
+
+Er is voor de views gebruik gemaakt van liquid, om zo dynamisch per kunstwerk en kunstenaar de detailpagina te kunnen renderen.
+
 Technologieën gebruikt:
 - Wordpress als headless CMS.
 - Liquid - CSS - Javascript.
-- 
+- CSS print stylesheets
 
 
 Structuur van de code:
