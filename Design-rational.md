@@ -7,15 +7,15 @@ Wij moeten een site maken voor jonge creatieven, waarop zij AI kunst kunnnen ont
 De opdrachtgever wilt graag dat met CSS print stylesheets het mogelijk is om geselecteerde pagina's uit te printen. 
 
 
-Opdrachtgever:
+### Opdrachtgever:
 Lectoraat Responsible It
 Hogeschool van Amsterdam
 
-Opdrachtomschrijving:
+### Opdrachtomschrijving:
 Een site maken waarop AI kunst ontdekt kan worden door jonge creatieven en zei kunnen oefenen met het maken van generative art in verschillende vormen. Ook zal de pagina dienen als een plek waar docenten oefeningen en werk vanaf kunnen halen om te delen met hun studenten.
 
 
-Randvoorwaarden:
+### #Randvoorwaarden:
 - Wordpress als een headless CMS gebruiken.
 - Moet dynamisch werken voor minimaal 10 kunstwerken.
 - Presenteren aan de opdrachtgever op 13 juni.
@@ -24,25 +24,25 @@ Randvoorwaarden:
 ## 2. Probleemdefinitie
 Hier formuleren we het probleem of de uitdaging waar dit project een antwoord op biedt.
 
-Probleemstelling:
+### Probleemstelling:
 [Wat is het probleem dat opgelost moet worden? Waarom is dit belangrijk voor de doelgroep?]
 
-Doelgroep:
+### Doelgroep:
 De doelgroep is jonge creatieven die willen leren over AI kunst en docenten.
 
 ## 3. Oplossing (Ontwerpkeuzes)
 In dit onderdeel lichten we toe hoe ons ontwerp of product het geformuleerde probleem oplost. We tonen en beargumenteren belangrijke ontwerpbeslissingen.
 
-Concept:
+### Concept:
 Een pagina met een abstract en tegelijk wel strak en overzichtelijk ontwerp. Veel kleuren in gradients met een nadruk op paars en blauw, omdat deze kleuren staan voor creativiteit, waar deze site erg op gericht is.
 
-Belangrijke ontwerpkeuzes:
+### Belangrijke ontwerpkeuzes:
 - De achtergrond op alle pagina's is een gradient die met de muis van de gebruiker meebeweegt. Dit bewegende effect is een van de vele micro interacties waar de site vol mee zit. 
 - Voor de pagina is Atkinson Hyperlegible gebruikt voor het font. Dit font is ontworpen voor optimale leesbaarheid, voor mensen met een slecht zicht of dyslexie.
 - Alle pagina's en interactieve elementen op de pagina's zijn ontworpen om te werken op alle schermformaten. 
 - De opdrachtgever wilde geen horizontale header en navigatie, dus de keuze is gemaakt om deze verticaal inklapbaar aan de linker zijkant van het scherm te maken.
 
-Mock-ups / wireframes / prototypen (optioneel):
+Prototypen/ontwerpen:
 [Link of afbeelding van je visuele ontwerp. Denk aan Figma, schetsen, etc.]
 
 ## 4. Uitleg van de code
@@ -52,13 +52,13 @@ Bij de CSS van de pagina zijn er voor verschillende elementen verschillende styl
 
 Er is voor de views gebruik gemaakt van liquid, om zo dynamisch per kunstwerk en kunstenaar de detailpagina te kunnen renderen.
 
-Technologieën gebruikt:
+### Technologieën gebruikt:
 - Wordpress als headless CMS.
 - Liquid - CSS - Javascript.
 - CSS print stylesheets
 
 
-Structuur van de code:
+### Structuur van de code:
 [Component/functie 1] – [Wat doet het? Waarom is het belangrijk?]
 
 [Component/functie 2] – [Eventuele bijzonderheden of uitdagingen]
