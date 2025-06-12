@@ -23,7 +23,7 @@ Een site maken waarop AI kunst ontdekt kan worden door jonge creatieven en zei k
 ## 2. Probleemdefinitie
 
 ### Doelgroep:
-De doelgroep is jonge creatieven die willen leren over AI kunst en docenten.
+De doelgroep is jonge creatieven die willen leren over AI kunst en docenten die hun leerlingen willen laten oefenen met AI kunst en nieuwe vormen van kunst willen laten ontdekken.
 
 ## 3. Ontwerp
 Hier lichten wij toe wat ons concept is, waarom wij welke ontwerpkeuzes hebben gemaakt, geven wij een overzicht van onze moodboards en prototypen en geven wij aan welke technieken en technologiën wij hebben gebruikt en waarom.
