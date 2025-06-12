@@ -64,5 +64,3 @@ Er is voor de views gebruik gemaakt van liquid, om zo dynamisch per kunstwerk en
 - CSS print stylesheets
 
 
-### Structuur van de code:
-
