@@ -9,6 +9,7 @@ De opdrachtgever wilt graag dat met CSS print stylesheets het mogelijk is om ges
 
 ### Opdrachtgever:
 Lectoraat Responsible It
+
 Hogeschool van Amsterdam
 
 ### Opdrachtomschrijving:
