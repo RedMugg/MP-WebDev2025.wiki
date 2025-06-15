@@ -35,14 +35,82 @@ De feedback op het idee van de bewegende achtergrond was positief alleen mocht h
 De tweede week begon ik met een begin maken aan de accesibility. Ik had naar de code van Sanne gekeken voor de opbouw van het block waarin de voorkeurs opties stonden. Daaruit heb ik de font-size aanpassen, en de light en dark mode gehaald die wij tot nu toe kunnen gebruiken. 
 Ik had nog nooit eerder een color scheme toggle gebruikt en moest dus eerst uitzoeken hoe dat werkte. 
 Ik kwam toen op de root aanpassen aan de hand van color-schemes.
+
 Dus heb ik een color scheme voor een dark mode gemaakt met donkere variaties van de huidige kleuren en deze color-scheme dark gegeven. 
 Toen met javascript heb ik de radiobutton verbonden aan de color-scheme en de toggle werkend gemaakt. Toen zag ik ook dat er een manier was om de color-scheme automatisch aan de mode van het browser te koppelen en heb ik dat ook toegepast en getest en dat werkte. 
 Als een browser dark mode gebruikt detecteerd de javascript dat en gebruikt het automatisch de dark colorscheme.
+```
+const root = document.documentElement;
+const colorRadios = document.querySelectorAll('input[name="colorMode"]');
+
+  function applyTheme(mode) {
+    if (mode === 'dark') {
+      root.setAttribute('data-color-scheme', 'dark');
+    } else if (mode === 'light') {
+      root.removeAttribute('data-color-scheme');
+    } else if (mode === 'auto') {
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (prefersDark) {
+        root.setAttribute('data-color-scheme', 'dark');
+      } else {
+        root.removeAttribute('data-color-scheme');
+      }
+    }
+  }
+```
 
 Voor de font-size merkte ik dat bij de knoppen die Sanne gebruikte, deze verplaatsten als je klikte, dus leek het mij beter om een slider te gebruiken, want dit maakte het soepeler en makkelijker om de font-size aan te passen. Je kan zo ook makkelijker zien wanneer het groot genoeg is en de tekst leesbaar is. 
-Bij de slider hoef je nu niet je muis te verplaatsen om de lettergrote op de juiste maat te krijgen, maar gewoon in 1 keer slepen tot de juiste grootte. Het probleem dat ik merkte met mijn javascript code was dat doordat de code ervoor zorgte dat de waarde van de font-size eruit kwam in pixels, deze helemaal niet responsive meer was voor view-width. Het lukte mij helaas niet om te te laten werken en responsive te blijven, dus 
+Bij de slider hoef je nu niet je muis te verplaatsen om de lettergrote op de juiste maat te krijgen, maar gewoon in 1 keer slepen tot de juiste grootte. Het probleem dat ik merkte met mijn javascript code was dat doordat de code ervoor zorgte dat de waarde van de font-size eruit kwam in pixels, deze helemaal niet responsive meer was voor view-width. Het lukte mij helaas niet om te te laten werken en responsive te blijven, dus heb ik dit tijdelijk gelaten en als er tijd over was, zou Stephan er naar kijken, omdat dit wel belangrijk was voor accesibility, maar voor onze doelgroep waarschijnlijk niet heel erg van toepassing was.
 
+Tot slot heb ik voor deze opties aan de buttons en de range localStorage verbonden. Hierbij heb ik code die ik heb gebruikt bij Browser Technologies deel overgenomen en aangepast zodat het werkte voor alles in dit bedienings paneel.
+```
+document.querySelector('form').addEventListener('click', function() {
+    // Pak van dit formulier (this) de formulierdata (met new FormData)
+    let formData = new FormData(this)
 
+    let temporaryObject = {}
+    // Sla dat op in localStorage
+    for (const keyValue of formData.entries()) {
+      temporaryObject[keyValue[0]] = keyValue[1]
+    }
+
+    // Sla dat laatste op in localStorage..
+    localStorage['mijn-form'] = JSON.stringify(temporaryObject)
+
+    console.log('localStorage', localStorage['mijn-form'])
+  });
+
+  if (localStorage['mijn-form']) {
+    const storedData = JSON.parse(localStorage['mijn-form']);
+
+    for (const key in storedData) {
+      const inputField = document.querySelector(`[name="${key}"]`);
+      if (inputField) {
+        // Voegt de waarde van de slider uit de local storage toe aan de label en zet de slider op de juiste waarde.
+        // Ook wordt de de fontsize op de pagina aangepast aan wat er uit de local storage gehaald wordt.
+        // if (inputField.type === "range") {
+        //       inputField.value = storedData[key];
+        //       slider.dispatchEvent(new Event('input'));
+        //       }
+
+        // Vult de value van de radio button in met de waarde die in de local storage staat.
+         if (inputField.type === "radio") {
+                var input = document.querySelector(`[name=${key}][value=${storedData[key]}]`)
+                if (input) {
+                  input.setAttribute ("checked", "checked")
+                } 
+            }
+      }
+    }
+  }
+
+  // Past de colorscheme die in de local storage staat toe aan de pagina.
+  const storedColorMode = localStorage.getItem('colorMode');
+if (storedColorMode) {
+  applyTheme(storedColorMode);
+}
+
+```
 
 
 ## Week 3
