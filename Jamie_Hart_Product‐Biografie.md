@@ -32,7 +32,7 @@ De feedback op het idee van de bewegende achtergrond was positief alleen mocht h
 
 
 ## Week 2
-De tweede week begon ik met een begin maken aan de accesibility. Ik had naar de code van Sanne gekeken voor de opbouw van het block waarin de voorkeurs opties stonden. Daaruit heb ik de font-size aanpassen, en de light en dark mode gehaald die wij tot nu toe kunnen gebruiken. 
+De tweede week begon ik met een begin maken aan de accesibility. Hierbij heb ik veel aan mijn leerdoel van javascript gewerkt. Ik had naar de code van Sanne gekeken voor de opbouw van het block waarin de voorkeurs opties stonden. Daaruit heb ik de font-size aanpassen, en de light en dark mode gehaald die wij tot nu toe kunnen gebruiken. 
 Ik had nog nooit eerder een color scheme toggle gebruikt en moest dus eerst uitzoeken hoe dat werkte. 
 Ik kwam toen op de root aanpassen aan de hand van color-schemes.
 
@@ -111,6 +111,9 @@ if (storedColorMode) {
 }
 
 ```
+In het scherm zit ook nog de optie om animaties rustiger of uit te zetten. Dit werkt nog niet maar dit kan gebruikt worden om bepaalde hovers, of het bewegen van de gradient op de achtergrond stil te laten staan of langzamer te laten bewegen.
+
+
 
 
 ## Week 3
