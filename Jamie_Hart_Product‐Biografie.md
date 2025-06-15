@@ -25,7 +25,8 @@ Deze bewegende achtergrond vonden wij wel mooi en leek een goeie toevoeging aan 
 Ik heb dat toen gemaakt met een radial gradient die met javascript verbonden is aan de muis en dat zag er zo uit:
 ![Week 1 gradient](https://github.com/user-attachments/assets/a5cacf4f-0cba-4014-8568-24854f486921)
 
-De feedback op het idee van de bewegende achtergrond was positief alleen mocht het contrast op de kleuren wat beter.
+In dit opzicht heb ik dus al aan mijn leerdoel gewerkt van meer toevoegen aan het design en meer input in het ontwerpprocess en is het ook meteen geslaagd.
+De feedback op het idee van de bewegende achtergrond was positief alleen mocht het contrast op de kleuren wat beter. Verder was de navigatie in de header heel erg groot en was die ook niet nodig op de andere pagina's. Die moest dus inklapbaar worden om zo ruimte te besparen op de pagina. 
 
 
 
@@ -46,6 +47,18 @@ Bij de slider hoef je nu niet je muis te verplaatsen om de lettergrote op de jui
 
 ## Week 3
 De opdrachtgever wilde graag een verticale header in plaats van een traditionele horizontale header. Deze header hadden wij al gemaakt maar deze was erg groot en moest dus inklapbaar gemaakt worden. Daar ging ik aan werken. Ik had al met details in html gewerkt en dit leek mij dus de meest logische optie ervoor. Ik moest wel de html structuur van de huidige navigatie omzetten en aanpassen. 
+De html voor de header bevatte eerst div's en een ul met li's en dit heb ik semantisch gemaakt door zoals het hoort het op te bouwen uit een <nav> tag met daarbinnen <a>'s inplaats van li's. De code zag er dus als volgt uit.
+<header>
+      <details id="headerCollapsNavBar">
+        <summary class="headerNavBarIcon">☰</summary>
+          <nav class="headerNavBar">
+            <a href="/">Home</a>
+            <a href="/overview">Collection</a>
+            <a href="">Contact</a>
+          </nav>
+      </details>
+  </header>
+
 Het probleem waarbij ik hierbij tegenaan liep, was dat een details niet zoals andere html elementen geanimeerd kan worden, maar gelukkig is daar door een nieuwe functie in CSS wel een manier voor. 
 Uit de video op youtube van Kevin Powell ging ik proberen dit te doen en toen dit niet lukte heb ik Sanne om hulp gevraagd en heb ik het uiteindelijk aan de praat gekregen. Zo kon de header naar de zijkant uitklappen en animeerde deze smooth.
 
