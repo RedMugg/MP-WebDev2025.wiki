@@ -2,6 +2,9 @@
 
 Dit is de product biografie van Jamie Hart. Hierin is per week mijn process te zien, wat ik heb gedaan aan het project, wat voor vooruitgang ik heb gemaakt en of/op welke manier ik aan mijn leerdoelen heb gewerkt.
 
+
+
+
 ## Week 1
 - Pintrest
 - Moderne kunst musea (Sites)
@@ -20,15 +23,14 @@ Ik had deze site gevonden van Monopo London en dat vond derest van de groep ook 
 
 Deze bewegende achtergrond vonden wij wel mooi en leek een goeie toevoeging aan de site voor op de achtergrond van de pagina.
 Ik heb dat toen gemaakt met een radial gradient die met javascript verbonden is aan de muis en dat zag er zo uit:
-<img src="">
+![Week 1 gradient](https://github.com/user-attachments/assets/a5cacf4f-0cba-4014-8568-24854f486921)
 
 De feedback op het idee van de bewegende achtergrond was positief alleen mocht het contrast op de kleuren wat beter.
 
-## Week 2
-- Accesibility
-- Gradient aanpassen met css en meer lagen
-- Kleuren voor light en dark mode
 
+
+
+## Week 2
 De tweede week begon ik met een begin maken aan de accesibility. Ik had naar de code van Sanne gekeken voor de opbouw van het block waarin de voorkeurs opties stonden. Daaruit heb ik de font-size aanpassen, en de light en dark mode gehaald die wij tot nu toe kunnen gebruiken. 
 Ik had nog nooit eerder een color scheme toggle gebruikt en moest dus eerst uitzoeken hoe dat werkte. 
 Ik kwam toen op de root aanpassen aan de hand van color-schemes.
@@ -37,9 +39,16 @@ Toen met javascript heb ik de radiobutton verbonden aan de color-scheme en de to
 Als een browser dark mode gebruikt detecteerd de javascript dat en gebruikt het automatisch de dark colorscheme.
 
 Voor de font-size merkte ik dat bij de knoppen die Sanne gebruikte, deze verplaatsten als je klikte, dus leek het mij beter om een slider te gebruiken, want dit maakte het soepeler en makkelijker om de font-size aan te passen. Je kan zo ook makkelijker zien wanneer het groot genoeg is en de tekst leesbaar is. 
-Bij de slider hoef je nu niet je muis te verplaatsen om de lettergrote op de juiste maat te krijgen, maar gewoon in 1 keer slepen tot de juiste grootte.
+Bij de slider hoef je nu niet je muis te verplaatsen om de lettergrote op de juiste maat te krijgen, maar gewoon in 1 keer slepen tot de juiste grootte. Het probleem dat ik merkte met mijn javascript code was dat doordat de code ervoor zorgte dat de waarde van de font-size eruit kwam in pixels, deze helemaal niet responsive meer was voor view-width. Het lukte mij helaas niet om te te laten werken en responsive te blijven, dus 
+
+
+
 
 ## Week 3
+De opdrachtgever wilde graag een verticale header in plaats van een traditionele horizontale header. Deze header hadden wij al gemaakt maar deze was erg groot en moest dus inklapbaar gemaakt worden. Daar ging ik aan werken. Ik had al met details in html gewerkt en dit leek mij dus de meest logische optie ervoor. Ik moest wel de html structuur van de huidige navigatie omzetten en aanpassen. 
+Het probleem waarbij ik hierbij tegenaan liep, was dat een details niet zoals andere html elementen geanimeerd kan worden, maar gelukkig is daar door een nieuwe functie in CSS wel een manier voor. 
+Uit de video op youtube van Kevin Powell ging ik proberen dit te doen en toen dit niet lukte heb ik Sanne om hulp gevraagd en heb ik het uiteindelijk aan de praat gekregen. Zo kon de header naar de zijkant uitklappen en animeerde deze smooth.
+
 
 
 ## Week 4
