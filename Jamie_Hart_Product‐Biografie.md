@@ -1,4 +1,6 @@
-#Product Biografie: Jamie Hart
+# Product Biografie: Jamie Hart
+
+## Inleiding
 
 Dit is de product biografie van Jamie Hart. Hierin is per week mijn process te zien, wat ik heb gedaan aan het project, wat voor vooruitgang ik heb gemaakt en of/op welke manier ik aan mijn leerdoelen heb gewerkt.
 <nav>
@@ -172,3 +174,8 @@ Dit was de code die nodig was om dit te laten lukken.
 
 
 ## Week 5
+
+## Reflectie
+- Samenwerking
+- Leerdoelen
+- Resultaat
