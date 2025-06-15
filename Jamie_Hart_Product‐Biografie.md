@@ -2,10 +2,11 @@
 
 Dit is de product biografie van Jamie Hart. Hierin is per week mijn process te zien, wat ik heb gedaan aan het project, wat voor vooruitgang ik heb gemaakt en of/op welke manier ik aan mijn leerdoelen heb gewerkt.
 <nav>
-<a href="#week-1">- Week 1</a>
-<a href="#week-1">- Week 1</a>
-<a href="#week-1">- Week 1</a>
-
+- <a href="#week-1">Week 1</a>
+- <a href="#week-2">Week 2</a>
+- <a href="#week-3">Week 3</a>
+- <a href="#week-4">Week 4</a>
+- <a href="#week-5">Week 5</a>
 </nav>
 
 
