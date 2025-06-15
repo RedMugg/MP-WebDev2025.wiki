@@ -64,6 +64,28 @@ De html voor de header bevatte eerst div's en een ul met li's en dit heb ik sema
 Het probleem waarbij ik hierbij tegenaan liep, was dat een details niet zoals andere html elementen geanimeerd kan worden, maar gelukkig is daar door een nieuwe functie in CSS wel een manier voor. 
 Uit de video op youtube van Kevin Powell ging ik proberen dit te doen en toen dit niet lukte heb ik Sanne om hulp gevraagd en heb ik het uiteindelijk aan de praat gekregen. Zo kon de header naar de zijkant uitklappen en animeerde deze smooth.
 
+Dit was de code die nodig was om dit te laten lukken.
+```
+* {
+  interpolate-size: allow-keywords;
+}
+
+#headerNavigationDetail::details-content {
+  background-color: var(--colorHighlightWhite);
+  
+  height: 100%;
+  width: 0;
+  transition: 
+    width 0.5s,
+    content-visibility 1s; 
+  transition-behavior: allow-discrete;
+}
+
+#headerNavigationDetail[open]::details-content {
+  width: auto;
+}
+```
+
 
 
 ## Week 4
