@@ -1,11 +1,13 @@
-In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je schrijft over het proces, de iteraties, de werkwijze en de planning. Ook schetsen, testen, voorbeeld code en inspiratie zijn deel van de Product Biografie. De Product Biografie is individueel.
+#Product Biografie: Jamie Hart
 
-# Week 1
+Dit is de product biografie van Jamie Hart. Hierin is per week mijn process te zien, wat ik heb gedaan aan het project, wat voor vooruitgang ik heb gemaakt en of/op welke manier ik aan mijn leerdoelen heb gewerkt.
+
+## Week 1
 - Pintrest
 - Moderne kunst musea (Sites)
 - [Monopo](https://monopo.london/)
 
-##Inspiratie ontwerp
+### Inspiratie ontwerp
 In de eerste week van het project hebben we vooral inspiratie gezocht, om een start ontwerp voor de site te kunnen maken. 
 Een van mijn leerdoelen was ook dat ik meer wilde toevoegen of inbrengen in het ontwerpprocess. 
 Ik heb daarvoor op Pintrest gezocht voor welke style en kleuren ik passend vond. De kunst op de site van AI is veel abstract en modern dus, ging ik daar ook veel op zoeken en had de volgende dingen gevonden. 
@@ -22,7 +24,7 @@ Ik heb dat toen gemaakt met een radial gradient die met javascript verbonden is 
 
 De feedback op het idee van de bewegende achtergrond was positief alleen mocht het contrast op de kleuren wat beter.
 
-# Week 2
+## Week 2
 - Accesibility
 - Gradient aanpassen met css en meer lagen
 - Kleuren voor light en dark mode
@@ -37,12 +39,12 @@ Als een browser dark mode gebruikt detecteerd de javascript dat en gebruikt het 
 Voor de font-size merkte ik dat bij de knoppen die Sanne gebruikte, deze verplaatsten als je klikte, dus leek het mij beter om een slider te gebruiken, want dit maakte het soepeler en makkelijker om de font-size aan te passen. Je kan zo ook makkelijker zien wanneer het groot genoeg is en de tekst leesbaar is. 
 Bij de slider hoef je nu niet je muis te verplaatsen om de lettergrote op de juiste maat te krijgen, maar gewoon in 1 keer slepen tot de juiste grootte.
 
-# Week 3
+## Week 3
 
 
-# Week 4
+## Week 4
 
 
 
 
-# Week 5
+## Week 5
