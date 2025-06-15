@@ -48,6 +48,7 @@ Bij de slider hoef je nu niet je muis te verplaatsen om de lettergrote op de jui
 ## Week 3
 De opdrachtgever wilde graag een verticale header in plaats van een traditionele horizontale header. Deze header hadden wij al gemaakt maar deze was erg groot en moest dus inklapbaar gemaakt worden. Daar ging ik aan werken. Ik had al met details in html gewerkt en dit leek mij dus de meest logische optie ervoor. Ik moest wel de html structuur van de huidige navigatie omzetten en aanpassen. 
 De html voor de header bevatte eerst div's en een ul met li's en dit heb ik semantisch gemaakt door zoals het hoort het op te bouwen uit een <nav> tag met daarbinnen <a>'s inplaats van li's. De code zag er dus als volgt uit.
+```
 <header>
       <details id="headerCollapsNavBar">
         <summary class="headerNavBarIcon">☰</summary>
@@ -58,6 +59,7 @@ De html voor de header bevatte eerst div's en een ul met li's en dit heb ik sema
           </nav>
       </details>
   </header>
+```
 
 Het probleem waarbij ik hierbij tegenaan liep, was dat een details niet zoals andere html elementen geanimeerd kan worden, maar gelukkig is daar door een nieuwe functie in CSS wel een manier voor. 
 Uit de video op youtube van Kevin Powell ging ik proberen dit te doen en toen dit niet lukte heb ik Sanne om hulp gevraagd en heb ik het uiteindelijk aan de praat gekregen. Zo kon de header naar de zijkant uitklappen en animeerde deze smooth.
