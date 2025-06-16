@@ -253,4 +253,6 @@ Tot slot het leerdoel waar ik waarschijnlijk het minste mee heb gedaan is optijd
 
 #### Resultaat
 In het geheel ben ik erg blij met het ontwerp. Het is redelijk simpel, maar toch past het goed bij het concept van de website. Het was vooral fijn om te horen hoe enthousiast de opdracvhtgeven Yuri was elke keer als wij een voortgangs gesprek hadden met hem en vooral toen hij het eindresultaat zag.
-Tijdens deze 5 weken heb ik goed aan al mijn leerdoelen gewerkt en grotendeels behaald. 
+
+Tijdens deze 5 weken heb ik goed aan al mijn leerdoelen gewerkt en grotendeels behaald en heb ik iets bereikt waar ik heel goed op door kan bouwen.
+![image](https://github.com/user-attachments/assets/2aa8c51f-d7bb-494a-a437-e1cd29963c58)
