@@ -228,11 +228,29 @@ function animate() {
 animate();
 ```
 
+Verder heb ik ervoor gezorgt dat de styling van verschillende elementen over de hele pagina consistent werd. In de filter selects, het accesibility menu, de header en de toggle voor list en grid view op de overview en nog een aantal andere punten.
 
 
 ## Week 5
+De laatste week heb ik aan een aantal dingen gewerkt. Zorgen dat de home en overview pagina volledig responsive zijn voor alle scherm voormaten kostte vooral veel tijd en dat had ik ook nog niet eerder gedaan, dus dat was ook een goed leermoment. Vooral heb ik veel maat eenheden aangepast om deze responsive te maken. 
+Ik heb ook de header een laatste keer aangepast. Eerst had ik deze in een grid op de body gezet, maar dit liet de hele tijd een strook aan de linkerzijde van het scherm, waar de content in de main niet in kon en het dus niet gecentreerd was. De header heb ik dus position: absolute gegeven, zodat de content in het midden van het scherm zat.
 
 ## Reflectie
-- Samenwerking
-- Leerdoelen
-- Resultaat
+### Samenwerking
+De samenwerking van het project ging vanaf het begin eigenlijk wel heel soepel. Wij hebben tijdens de 5 weken geen conflicten gehad en iedereen heeft netjes gedaan wat er van hun verwacht werd. 
+Ook heeft iedereen de kans gehad om aan hun leerdoelen te werken en om deze te behalen.
+
+### Leerdoelen
+Mijn leerdoelen waren in betrekking tot een paar dingen. Proffessioneel uitziende websites maken, Meer oefenen met javascript, beter leren ontwerpen en meer inbrengen in het ontwerpprocess en eerder hulp vragen bij klasgenoten. 
+
+Ik heb volgens mij aan al mijn leerdoelen voldaan. Ik heb gewerkt aan het ontwerp van de site om het netjes eruit te laten zien en de styling consistent te maken in het hele project. Dit waren elementen die ik heb gebruikt om de pagina er proffesioneel uit te laten zien en ik denk dat ookal het wel beter kan, het wel een goed begin was en goeie oefening was hieraan te werken.
+
+Ik heb ook geoefend met Javascript tijdens het project. Voor de gradient en de accesibility heb ik ermee gewerkt, waarbij ik code zelf heb geschreven en ook bepaalde code heb aangepast om te laten werken voor ons project. Ik weet niet of ik heel veel beter ben geworden in JS, maar ik heb er wel mee geoefend, wat erg fijn was.
+
+In de eerste weken heb ik al mijn doel gehaald voor het ontwerpprocess. Ik heb gekeken naar hoe mijn klasgenoten inspiratie en ideëen opwekten en dit ook geprobeerd. Dit deden ze door op pintrest te kijken, onderzoek te doen naar kleuren, etc. Ik ging zelf kijken naar wat voor site wij aan het maken waren en soortgelijke sites vinden en daar inspiratie van nemen. Ik kwam toen op monopo.london, waar wij veel inspiratie voor hebben meegenomen in ons ontwerp. Iets waar ik blij mee ben, omdat het meteen bewezen heeft, dat ik ook die toevoeging kan doen aan een ontwerp.
+
+Tot slot het leerdoel waar ik waarschijnlijk het minste mee heb gedaan is optijd vragen om hulp bij docenten of klasgenoten. Ik heb wel om hulp gevraagd een paar keer, maar bij sommige dingen zoals de lettergrootte slider heb ik telang gewacht met het vragen om hulp om het werkend te krijgen, waardoor het aan het einde van het project ook niet werkte helaas.
+
+#### Resultaat
+In het geheel ben ik erg blij met het ontwerp. Het is redelijk simpel, maar toch past het goed bij het concept van de website. Het was vooral fijn om te horen hoe enthousiast de opdracvhtgeven Yuri was elke keer als wij een voortgangs gesprek hadden met hem en vooral toen hij het eindresultaat zag.
+Tijdens deze 5 weken heb ik goed aan al mijn leerdoelen gewerkt en grotendeels behaald. 
