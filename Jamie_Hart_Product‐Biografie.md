@@ -169,7 +169,64 @@ Dit was de code die nodig was om dit te laten lukken.
 
 
 ## Week 4
+Deze week heb ik vooral aan algemene styling gewerkt. Ik heb na een gesprek met Sanne eraan gewerkt om de bewegende achtergrond gradient in combinatie met CSS te laten werken, in plaats van de gradient in te laten in javascript. Dit is gedaan met hulp van een codepen van Sanne waarin hij hetzelfde concept gebruikt. Met custom properties de X en Y begin positie van de gradient bepalen en mouse-move eraan verbinden. Samen met Stephan hebben wij het zo laten werken.
+```
+#gradient {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
 
+  min-height: 100%;
+  z-index: -1;
+
+  background-color: var(--gradientBack);
+  background-image:
+    radial-gradient(at calc(var(--currentX, 0.5) * 30%) calc(var(--currentY, 0.5) * 80%), var(--colorPearlPink) 0px, transparent 50%),
+    radial-gradient(at calc(var(--currentX, 0.5) * 100%) calc(var(--currentY, 0.5) * 50%), var(--colorPearlBlue) 0px, transparent 50%),
+    radial-gradient(at calc(var(--currentX, 0.5) * 50%) calc(var(--currentY, 0.5) * 16.66%), var(--colorLavenderSheen) 0px, transparent 50%),
+    radial-gradient(at calc(var(--currentX, 0.5) * 100%) calc(var(--currentY, 0.5) * 70%), var(--colorSoftMint) 0px, transparent 50%),
+    radial-gradient(at calc(var(--currentX, 0.5) * 66.66%) calc(var(--currentY, 0.5) * 50%), var(--colorHighlightWhite) 0px, transparent 50%),
+    radial-gradient(at calc(var(--currentX, 0.5) * 50%) calc(var(--currentY, 0.5) * 160%), var(--colorAccesibilityBlock) 0px, transparent 50%),
+    radial-gradient(at calc(var(--currentX, 0.5) * 0%) calc(var(--currentY, 0.5) * 100%), var(--colorGlowShadow) 0px, transparent 50%),
+    radial-gradient(at calc(var(--currentX, 0.5) * 50%) calc(var(--currentY, 0.5) * 200%), var(--colorGlowShadow) 0px, transparent 50%),
+    radial-gradient(at calc(var(--currentX, -6) * 20%) calc(var(--currentY, 0.5) * 180%), var(--colorGlowShadow) 0px, transparent 100%);
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-blend-mode: color;
+}
+```
+
+```
+const gradient = document.getElementById('gradient'); // Zorg dat dit element bestaat
+
+let targetX = 0;
+let targetY = 0;
+let currentX = 0;
+let currentY = 0;
+
+document.addEventListener('mousemove', (e) => {
+  targetX = (e.clientX / window.innerWidth) * 100;
+  targetY = (e.clientY / window.innerHeight) * 100;
+});
+
+function animate() {
+  // Lerp om huidige waarden richting target te bewegen
+  const delayFactor = 0.04; // Hoe kleiner, hoe trager de animatie
+
+  currentX += (targetX - currentX) * delayFactor;
+  currentY += (targetY - currentY) * delayFactor;
+
+ gradient.style.setProperty('--currentX', currentX / 100);
+ gradient.style.setProperty('--currentY', currentY / 100);
+
+  requestAnimationFrame(animate);
+}
+
+animate();
+```
 
 
 
