@@ -1,0 +1,228 @@
+# ✨ Meesterproef Documentatie
+
+## Week 1
+
+### Maandag 12 mei
+
+#### Leerdoelen
+- Leerdoelen moeten duidelijker en gevarieerder.
+- Beschrijf ook waarom en hoe je deze gaat aanpakken.
+
+#### Briefing
+- Limieten van de klant bepalen.
+- Hoofddoel van de klant achterhalen.
+- Communicatiemethoden met de opdrachtgever vastleggen.
+- Huisstijl & designopties bespreken:
+  - Componenten
+  - Logo’s
+  - Kleuren
+- Verwachtingen voor de komende 5 weken.
+- Contactpersonen bepalen.
+- Testmethodes bespreken.
+- Feedbackgesprekken inplannen.
+- Doelgroep bepalen.
+- Voorbeeldplanning + milestones maken.
+- Bedrijfsonderzoek:
+  - Wat of wie is het bedrijf?
+  - Wat is de kracht?
+  - In welke branche zit het bedrijf?
+- No-go’s vaststellen.
+- Coachgesprekken voor individueel en teamverband.
+- GitHub features en coding standards checken.
+- Vrijdag: debriefing.
+- Duidelijke comments schrijven.
+- CSS overzichtelijk houden.
+- Aparte root stylesheets gebruiken.
+- Vragen naar voorkeur voor Wordpress of ander systeem.
+
+---
+
+### Dinsdag 13 mei – Eerste Meeting met Opdrachtgever
+
+#### Bevindingen
+- Data nog niet in WordPress.
+- Minimaal 10 kunstenaars weergeven.
+- Engels ↔ Nederlands vertaling vergelijken (zelf of via API).
+- Lettertype staat vast.
+- Vrije huisstijlkeuze.
+- Menu met uitschuivend paneel.
+- **Doelgroep**: jonge creatieven + docenten.
+- Instructieboekje niet te ingewikkeld.
+- Testen buiten CMD met studenten zonder UX/webdesign ervaring.
+- Accessibility belangrijk, maar niet te diepgaand.
+- Structuur: Sanne’s code aanhouden.
+- Gebruik van **P5.js** aanbevolen.
+- Achteraf uitleggen waarom bepaalde keuzes gemaakt zijn.
+
+---
+
+### Woensdag 14 mei – Designgesprek met Cyd
+
+- Codeconventies afspreken.
+- Pushing/planning afspreken.
+- Bescherm branches via GitHub rules.
+- Pull request met beschrijving.
+- Reviews en comments gebruiken.
+- Issues gebruiken.
+
+---
+
+### Donderdag 15 mei – Feedback Sanne
+
+- Eigen stijl voor kunstenaarsdetailpagina.
+- SVG filters gebruiken.
+- **ShaderGradient.co** voor bewegende gradients.
+- Scroll-triggered animaties (CSS) overwegen.
+
+---
+
+### Vrijdag 16 mei – Debriefing + Voorbereiding
+
+#### Mijn Rol
+- 3 huisstijlsheets
+- Layout moodboard
+- Inspiratie: Cosmos website
+- GSAP tutorial geprobeerd, nog niet gelukt
+
+#### Feedback Yuri
+- Meer contrast, minder wit/grijs/gradient.
+- Toevoegen: About us & Contact.
+- Grid is te standaard.
+- **Kunstwerk-sectie**:
+  - Werk zelf
+  - Kunstenaar
+  - Oefening (via pop-up of iFrame).
+- Pop-up: functioneel, zonder effecten.
+- WordPress: liever geen posts/pages, alles eruit.
+- Excel handig voor filtering/sortering.
+
+---
+
+## Week 2
+
+### Maandag 19 mei – Coachgesprek Vasilis
+
+- We zijn goed op weg.
+
+---
+
+### Dinsdag 20 mei – GSAP met Cyd
+
+- Client moet de gewenste acties volgen.
+- **Plan voor woensdag**:
+  - Detailpagina
+  - Huidige section committen → main
+  - Nieuwe branch aanmaken
+
+#### Productbiografie bijhouden:
+- Opdracht
+- Design
+- Proces
+
+---
+
+### Woensdag 21 mei
+
+- Gesprek met Cyd
+- Weekly Nerd
+- Werken aan detailpagina:
+  - Werk
+  - Kunstenaar
+  - Oefening in popup
+
+#### Code Review - Cyd
+- Codeconventies document in README.
+- Lage streepjes & camelCase verbeteren.
+- Ontwerp mogelijk te druk.
+
+---
+
+### Donderdag 22 mei – Feedback Sanne
+
+- Opslaan-knop voor docenten.
+- GSAP: minder motion, achtergrond invullen.
+- Tekst vasthangen aan achtergrond.
+- Mobile-first aanpak.
+
+---
+
+### Vrijdag 23 mei – Feedback Yuri
+
+- Extra control om gradients uit te zetten.
+- Menu is lomp → subtieler, afgeronde hoeken.
+- Filters toevoegen.
+- Opdrachten structureren.
+- **Illustratie genereren** bij opdrachten.
+
+---
+
+## Week 3
+
+### Maandag 26 mei – Coachgesprek Vasilis
+
+- A3 vouwen tot klein boekje.
+- Klant is tevreden – top!
+- Bewegend beeld:
+  - Short URLs gebruiken.
+
+---
+
+### Maandag 2 juni – Feedback Yuri
+
+- Check laadtijd van JavaScript.
+- Nieuwe lijsten voor oefeningen.
+- Aparte oefening-pagina’s.
+
+#### Print Sheets
+- Voorzijde + achterzijde van opdrachten.
+- Mooie afbeelding = groot weergeven.
+- Geen ronde hoeken → te web-achtig.
+- Code compact houden.
+- Houd het **kaal & minimalistisch**: _Less is more!_
+- Buttons alleen outline.
+- Geen iconen bij knoppen.
+- Voorkeurenknop kleiner.
+
+#### Header
+- Items dichter bij elkaar.
+- Header moet kunnen inklappen/uitklappen.
+
+#### Index
+- Background verwijderen.
+- Grotere tekst op homepagina.
+
+---
+
+### 4 juni – Gesprek met Cyd
+
+(Geen extra notities vermeld)
+
+---
+
+### 6 juni – Feedback Yuri
+
+#### Testen!
+- Testopdrachten geven, zoals:
+  - Oefening bekijken
+  - Pagina printen
+
+#### To-do’s
+- Alle opdrachten moeten dynamisch worden.
+- List view toevoegen.
+- Generatieve kunst verder uitwerken.
+- Print stylesheets:
+  - Dubbelzijdig
+  - Pagina’s selecteerbaar maken
+
+#### Domein
+- Online zetten op: `aiaiai.art`
+- Git repo met volledige code delen
+
+#### Verantwoorde Website Pagina
+- Waarom is deze site goed gecodeerd?
+- Welke code is overgenomen van Sanne?
+- Waarom is Sanne’s code goed?
+- Designkeuzes (zoals: Atkinson Hyperlegible font)
+
+#### Presentatie
+- Testresultaten tonen!
