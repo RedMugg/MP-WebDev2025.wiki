@@ -24,3 +24,7 @@ Wat eruit kwam te zien als:
 ![image](https://github.com/user-attachments/assets/f29a4857-f703-461c-9ce5-b96f6c043828)
 
 Hierbij ontbraken bij sommige kunstwerken afbeeldingen en bijvoorbeeld een link naar de pagina over de kunstwerken.
+
+### Eerste gesprek met de opdrachtgever
+Toen wij ons eerste gesprek hadden met onze opdrachtgever kwam al snel naar voren dat de stijl een stuk abstracter kon en dat er eigenlijk meer kleur in moest. Wij zijn hierdoor gelijk weer onderzoek gaan doen naar andere websites en kwamen al snel op pagina's van musea en andere kunst websites. <br>
+Ons uiteindelijk grootste voorbeeld die wij hieruit hebben gepakt was de website van [Monopo](https://monopo.london). Hier zijn wij dan ook op gaan voortborduren.
