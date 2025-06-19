@@ -107,7 +107,10 @@
 
 ### Dinsdag 20 mei – GSAP met Cyd
 
-gsap code: ```js 
+gsap code: 
+
+
+```js 
 
 gsap.registerPlugin(ScrollTrigger);
 const contents = gsap.utils.toArray("#scrollContainer .content");
@@ -174,9 +177,6 @@ ScrollTrigger.create({
     onEnterBack: () => gsap.to("#textScrollContainer", {opacity: 1, duration: 0.3}),
     onLeaveBack: () => gsap.to("#textScrollContainer", {opacity: 0, duration: 0.3}),
   });
-
-
-
 ```
 
 - Client moet de gewenste acties volgen.
