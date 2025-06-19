@@ -142,4 +142,60 @@ Deze was vrij simpel te maken doormiddel van de "checkbox/radio" elementen. Hier
 
 ![image](https://github.com/user-attachments/assets/3e574d3d-adbb-487f-a647-b35b62ed6a12)
 
+En dan in de CSS van de kunstwerken:
+
 ![image](https://github.com/user-attachments/assets/1f874aa3-2654-436c-b9f8-ca2b5c7671b3)
+
+
+De bovenstaande CSS techniek heb ik op alle nodige elementen toegepast om het zo werkend te krijgen:
+
+![2025-06-1902-54-56-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/2c7efec0-8415-4ebb-8804-0cadc2169536)
+
+
+
+Verder zijn wij samen deze week nog bezig geweest om alle opkomende merge errors op te lossen en de laatste puntjes op de i te zetten.
+
+
+### Eindgesprek met de opdrachtgever
+Tijdens dit gesprek kwam naar voren dat de opdrachtgever positief verrast was door ons eindproduct en het graag zelf in gebruik zou willen nemen. Hiervoor zijn alleen nog wat kleine dingen nodig zoals hoe zij zelf de site live krijgen op hun eigen domein (aiaiai.art)
+
+## Reflectie
+
+### Samenwerking
+De samenwerking ging vanaf het begin al heel soepel. Ik merkte achteraf dat ik zelf wel al snel (onbewust) de leiding nam maar naar mijn idee had de rest hier geen problemen mee. Wij hebben eigenlijk onze coach niet nodig gehad tijdens het hele proces. Alles verliep soepel en iedereen deed wat er van hem of haar verwacht werd. Ook waren er geen conflicten tussen teamgenoten en was het eigenlijk altijd heel gezellig met elkaar.
+
+### Leerdoelen
+
+Ik had al een aantal leerdoelen genoemd tijdens het proces maar die zal ik hier nog even kort benoemen.
+
+#### Netheid/Precies
+Ik ben hierop flink vooruitgegaan. Bij mij was al snel code en mappenindeling etc heel onoverzichtelijk voor anderen. Doordat ik nu met zon belangrijk project samen moest werken met een team was het heel belangrijk om dit wel op orde te hebben en ben ik gelijk vanaf het begin hier ook heel scherp op geweest voor mijzelf. Naar mijn weten is dit goed gelukt want tijdens het coderen en samenwerken zijn er eigenlijk nooit momenten geweest waarbij code of bestanden niet te vinden waren. (of met moeite)
+
+#### Samenwerken
+Tijdens de afgelopen weken heb ik mijn best gedaan om dingen uit handen te geven en gezorgd dat ik geen tunnelvisie zou krijgen betreft eigen ideeën of werk.
+Dit project heeft mij geleerd dat ik dat kan, dat anderen ook zeker wel wat weten van fatsoenlijke code zoals javascript of dergelijke. Ook durfde ik meer aan mijn teamgenoten te vragen als ik er zelf niet uit kwam. Normaal ben ik heel eigenwijs en vind ik dat ik het zelf op moet kunnen lossen. Nu ben ik er achter gekomen dat als ik het gewoon vraag het heel veel tijd kan schelen in het uiteindelijke proces. Dat was voor mij wel een heel goed realisatiemoment van de afgelopen weken.
+
+Hiernaast probeerde ik meer open te staan voor anderen hun ideeën en, vind ik, hebben wij echt goed kritisch naar elkaars ideeën en uitwerkingen gekeken, ook naar die van mij. Ik was dan ook wel blij dat mijn team mij hier zo nu en dan op wees zodat ik niet die tunnelvisie zou krijgen.
+
+#### Tools
+Ik heb tijdens dit project meerdere nieuwe handige tools ontdekt. Zowel binnen als buiten de code editor om. Dit zijn plugins geweest om bijvoorbeeld code op te schonen, duidelijker te maken of gewoon visueel sterker te maken.
+Ook ben ik achter wat online tools gekomen zoals een gradiënt picker en een CSS simplifyer. Deze hebben mij, maar ook het team, goed geholpen tijdens het gehele proces. Ik zou hier toch nog wel veel meer onderzoek naar willen doen in de toekomst op het coderen nog leuker en makkelijker te maken.
+
+#### Discipline
+Tijdens de minor ben ik er achter gekomen dat ik nog wat weinig zelfdiscipline heb. Dit was te merken aan mijn uitstelgedrag en te gevolgen daar van.
+Wel is mij opgevallen dat wanneer ik in een teamverband werk ik hier weinig tot geen last van heb. Dit komt waarschijnlijk doordat ik in een team een soort verantwoordelijkheidsgevoel heb die mij motiveert om goed aan de slag te gaan en dingen gewoon optijd af heb.
+
+Dit is nogmaals naar voren gekomen tijdens deze meesterproef. Ik heb voor de meesterproef vrijwel alles optijd af gekregen, ons team aangestuurd en over het algemeen geen achterstand of iets opgelopen.
+
+
+Helaas is dit niet verbeterd en zal ik toch na moeten gaan wat de oorzaak hiervan is wanneer ik zelfstandig een project of opdracht heb. Zelfs na de meesterproef is het mij niet gelukt om mijn individuele onderdelen op een fatsoenlijke manier/tijd af te krijgen.
+
+Dit slaat aan op de weekly nerds en mijn eigen blog van deze minor. Deze zal ik dan ook volgend jaar gewoon in moeten halen omdat dit gewoon niet af is.
+
+
+### Eindreflectie
+Dit project heeft mij heel veel geleerd op gebied van samenwerken en mijn functie binnen een team. Het eindresultaat ben ik heel trots op en ik vind het heel mooi hoe wij samen zo'n , evengoed nog,  uitgebreide website neer hebben kunnen zetten. Het ontwerp is misschien wat minimaal maar naar mijn idee is het niet te weinig, saai of leeg. Wij hebben goed de punten van onze opdrachtgever kunnen verwerken en hadden eigenlijk elke week wel een hele nieuwe iteratie om te laten zien met genoeg nieuwe punten waar aandacht aan besteed moest worden.
+De opdrachtgever was dan ook heel blij met het eindresultaat en ik kan zeggen dat ik daar net zo blij mee was.
+
+
+Ook is aan het einde door een kort gesprek met Sanne voor mij een "eye-opener" aan te pas gekomen waarbij ik inzag dat mijn gebrek zelfdiscipline heel specifiek lag op individuele projecten en dat ik tijdens groepsprojecten juist heel enthousiast en gedisciplineerd te werk ga. Het was fijn om dat te horen maar natuurlijk ook een hele wijze les dat ik daar echt nog aan moet werken.
