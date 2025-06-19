@@ -373,4 +373,14 @@ function createThumbnails() {
 #### Presentatie
 - Testresultaten tonen!
 
+### Leerdoelen reflectie
+
+#### JS Libraries
+Ik heb kennisgemaakt met de JavaScript-library P5. In het begin vond ik het lastig te begrijpen, vooral omdat de structuur en manier van werken anders was dan ik gewend was. Maar na wat meer herhaling en oefenen begon het steeds duidelijker te worden, en ging het me uiteindelijk een stuk beter af. Door verschillende voorbeelden te analyseren en zelf aanpassingen te maken, kreeg ik meer grip op hoe P5 werkt en hoe ik het kon gebruiken om mijn ideeën om te zetten in code. De opdrachtgever Yuri was ook erg tevreden met het eindresultaat van de generatieve kunst die ik heb gemaakt. Dit gaf me een extra boost in zelfvertrouwen. Daarom vind ik dat dit leerdoel behaald is en ik trots mag zijn op wat ik heb bereikt.
+
+#### vSamenwerken
+We hebben naar mijn mening heel goed samengewerkt. Na elke meeting met Yuri namen we de tijd om samen te zitten en de taken te verdelen. Dit verliep soepel en gestructureerd, wat ervoor zorgde dat we efficiënt konden werken. Binnen het team had iedereen zijn eigen specialiteiten en die wisten we goed te benutten. Zo richtte ik me vooral op de front-end werkzaamheden, terwijl andere teamleden zich meer bezighielden met de back-end. Die rolverdeling werkte in ons voordeel. Daarnaast hebben we gebruikgemaakt van Trello om overzicht te houden op de voortgang en hadden we dagelijks contact via de groepsapp. Dit maakte het makkelijk om ook vanuit huis dingen te bespreken en snel beslissingen te nemen. Al met al vond ik het een fijne en productieve samenwerking waarbij iedereen zijn verantwoordelijkheid nam.
+
+#### GSAP
+In de eerste weken van het project heb ik gewerkt aan een toffe GSAP-fotoscroll-animatie. Hier heb ik best lang aan gezeten, omdat ik in het begin niet precies begreep hoe GSAP werkte. Door veel te proberen en documentatie te lezen, begon het steeds beter te lukken. Uiteindelijk had ik een mooie en dynamische scroll-animatie gemaakt waar ik zelf erg trots op was. Helaas vond de opdrachtgever, Yuri, de animatie iets te druk en overweldigend voor de website, waardoor we hebben besloten deze uiteindelijk niet toe te voegen. Toch kijk ik met een goed gevoel terug op dit onderdeel van het project. Ik heb er ontzettend veel van geleerd, zowel over animatie in webdesign als over het toepassen van GSAP. Dat de animatie werkte en er visueel sterk uitzag, was voor mij al een mooie persoonlijke overwinning.
 
