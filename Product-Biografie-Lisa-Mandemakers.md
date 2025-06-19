@@ -123,6 +123,49 @@
 
 ### Woensdag 21 mei
 
+#### Werken aan Generative art
+```js const canvasCount = 3;
+const canvasSize = 240;
+let sketches = [];
+
+function createThumbnails() {
+  sketches.forEach(sk => sk.remove());
+  sketches = [];
+
+  for (let i = 0; i < canvasCount; i++) {
+    sketches.push(new p5((p) => {
+      let seed = Date.now() + i * 12345;
+      let t = 0;
+
+      let baseHue, styleType;
+
+      p.setup = function () {
+        let cnv = p.createCanvas(canvasSize, canvasSize);
+        cnv.parent('thumbnail-container');
+        p.noiseSeed(seed);
+        p.randomSeed(seed);
+        p.colorMode(p.HSB, 360, 100, 100, 100);
+
+        styleType = seed % 5;
+        baseHue = p.random(360);
+      };
+
+      p.draw = function () {
+        t += 0.01;
+        p.background(255);
+        p.translate(p.width / 2, p.height / 2);
+        p.noFill();
+
+        switch (styleType) {
+          case 0: drawRings(p, t, baseHue); break;
+          case 1: drawGrid(p, t, baseHue); break;
+          case 2: drawSpiral(p, t, baseHue); break;
+          case 3: drawBlob(p, t, baseHue); break;
+          case 4: drawSoundWaves(p, t, baseHue); break;
+        }
+      };
+ ```
+
 - Gesprek met Cyd
 - Weekly Nerd
 - Werken aan detailpagina:
@@ -224,5 +267,9 @@
 - Waarom is Sanne’s code goed?
 - Designkeuzes (zoals: Atkinson Hyperlegible font)
 
+
+## Week 6
 #### Presentatie
 - Testresultaten tonen!
+
+
