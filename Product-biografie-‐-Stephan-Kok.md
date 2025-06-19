@@ -152,7 +152,6 @@ De bovenstaande CSS techniek heb ik op alle nodige elementen toegepast om het zo
 ![2025-06-1902-54-56-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/2c7efec0-8415-4ebb-8804-0cadc2169536)
 
 
-
 Verder zijn wij samen deze week nog bezig geweest om alle opkomende merge errors op te lossen en de laatste puntjes op de i te zetten.
 
 
