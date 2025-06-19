@@ -77,7 +77,19 @@ Deze week heb ik mij gefocust op Wordpress en de implementatie hiervan in onze e
 
 
 Ik heb meer research gedaan naar de Wordpress Rest API en kwam er achter dat de data niet heel overzichtelijk meegegeven wordt.
-Het was de wens van de opdrachtgever om de verschillende kunstwerken allemaal als eigen pagina in wordpress te kunnen zetten. Hierdoor moest ik eerst alle pagina's fetchen.
+Het was de wens van de opdrachtgever om de verschillende kunstwerken allemaal als eigen pagina in wordpress te kunnen zetten. Hierdoor moest ik eerst een template pagina aanmaken met de volgende indeling:
+
+![image](https://github.com/user-attachments/assets/c43919fe-89d1-40f6-bb0f-1a2156745551)
+
+
+Wat er zo uit zou zien:
+
+![2025-06-1902-45-24-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/1ff6e56f-7bb6-48ca-94bb-93c61f031957)
+
+Hier is te zien dat ik voor en na elk blokje een "|" heb gezet. Dit was nodig om de verschillende elementen na de fetch te kunnen splitten.
+
+
+Nadat ik de pagina opgesteld had ben ik begonnen met een fetch functie voor alle wordpress pagina's.
 
 ![image](https://github.com/user-attachments/assets/9b88cffd-25e4-43f4-be00-281644d423c8)
 
@@ -101,4 +113,33 @@ Hierna heb ik een begin gemaakt om dit dynamisch te maken met de detailpagina al
 
 ### Vierde gesprek met de opdrachtgever
 
+Doordat ik mij voor dit gesprek verslapen had was ik helaas zelf niet aanwezig maar heeft het team wel aantekeningen gemaakt.
+Hieruit kwam naar voren dat hij nog graag een list view zou willen van de aangeboden kunstwerken. (Naast de "thumbnail view" die wij nu hebben)
 
+
+## Week 5
+De laatste week voor de meesterproef. <br>
+Hier heb ik mij gericht op het dynamisch maken van de detailpagina en de list view van de verschillende kunstwerken.
+
+
+Gelukkig werd bij elke wordpress pagina tijdens het fetchen al een ID meegegeven. Deze kon ik mooi gebruiken om op te vragen op de detailpagina om alleen de data van één specifieke pagina te krijgen. Bij het invullen van de data in de overview pagina wordt al een ID toegevoegd aan het link element.
+
+![image](https://github.com/user-attachments/assets/3cc09f80-4a16-4c1b-b9dd-4f06d08244f8)
+
+
+![image](https://github.com/user-attachments/assets/7048d0e1-f8b8-42e8-b4d1-59ee87474932)
+
+
+Deze data wordt vervolgens allemaal op dezelfde manier schoongemaakt en opgesplitst in een array.
+Ondertussen hebben wij meer afbeeldingen aan de wordpress pagina's toegevoegd om de detailpagina wat meer aan te kunnen kleden.
+Ook deze zijn in de array gezet en vervolgens wordt dit allemaal weer op de detailpagina aangevuld met een backup als de extra afbeeldingen niet op de wordpress pagina te vinden zijn.
+
+![image](https://github.com/user-attachments/assets/eb443401-6a93-4b53-960b-5f4deaca2b21)
+
+
+Nu ik dit werkend heb gekregen ben ik aan de slag gegaan met de list view.
+Deze was vrij simpel te maken doormiddel van de "checkbox/radio" elementen. Hiermee kon doormiddel van een zelfde soort code als Jamie had gemaakt voor de "Dark/Light mode" te gebruiken makkelijk een switch maken voor de styling.
+
+![image](https://github.com/user-attachments/assets/3e574d3d-adbb-487f-a647-b35b62ed6a12)
+
+![image](https://github.com/user-attachments/assets/1f874aa3-2654-436c-b9f8-ca2b5c7671b3)
