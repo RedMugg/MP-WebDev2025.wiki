@@ -107,6 +107,7 @@ Vervolgens is met het splitten alles opnieuw in een array gezet om de losse elem
 
 
 Deze array wordt vervolgens gefilterd door een stuk code die Dannii gemaakt heeft en op dezelfde manier als de eerste versie in een template op de pagina gezet.
+
 ![image](https://github.com/user-attachments/assets/362570a1-e886-4f61-b1fb-59cfb233973f)
 
 Hierna heb ik een begin gemaakt om dit dynamisch te maken met de detailpagina alleen liep ik hier op de vrijdagmiddag een beetje op vast.
