@@ -1,4 +1,4 @@
-# ✨ Meesterproef Documentatie
+# Meesterproef Documentatie Lisa Mandemakers
 
 ## Week 1
 
