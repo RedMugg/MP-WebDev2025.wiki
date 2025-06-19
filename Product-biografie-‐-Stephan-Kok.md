@@ -198,4 +198,4 @@ Dit project heeft mij heel veel geleerd op gebied van samenwerken en mijn functi
 De opdrachtgever was dan ook heel blij met het eindresultaat en ik kan zeggen dat ik daar net zo blij mee was.
 
 
-Ook is aan het einde door een kort gesprek met Sanne voor mij een "eye-opener" aan te pas gekomen waarbij ik inzag dat mijn gebrek zelfdiscipline heel specifiek lag op individuele projecten en dat ik tijdens groepsprojecten juist heel enthousiast en gedisciplineerd te werk ga. Het was fijn om dat te horen maar natuurlijk ook een hele wijze les dat ik daar echt nog aan moet werken.
+Ook is aan het einde door een kort gesprek met Sanne voor mij een "eye-opener" aan te pas gekomen waarbij ik inzag dat mijn gebrek aan zelfdiscipline heel specifiek lag op individuele projecten en dat ik tijdens groepsprojecten juist heel enthousiast en gedisciplineerd te werk ga. Het was fijn om dat te horen maar natuurlijk ook een hele wijze les dat ik daar echt nog aan moet werken.
