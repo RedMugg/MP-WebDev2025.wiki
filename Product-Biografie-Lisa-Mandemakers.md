@@ -311,7 +311,7 @@ function createThumbnails() {
 - Grotere tekst op homepagina.
 
 ---
-
+## week 4
 ### 4 juni – Gesprek met Cyd
 #### Verder werken aan generative art
 ```js       // -- SPIRAL: variatie in aantal lagen, noise schaal & snelheid per laag
