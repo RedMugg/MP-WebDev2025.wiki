@@ -237,8 +237,33 @@ function createThumbnails() {
 ---
 
 ### 4 juni – Gesprek met Cyd
+#### Verder werken aan generative art
+```js       // -- SPIRAL: variatie in aantal lagen, noise schaal & snelheid per laag
+      function drawSpiral(p, t, baseHue) {
+        let layers = 2 + Math.floor(p.noise(seed) * 3);
+        for (let layer = 0; layer < layers; layer++) {
+          let hue = (baseHue + layer * 40 + seed * 0.5) % 360;
+          let fillCol = p.color(hue, 60, 80, 50);
+          let strokeCol = p.color(hue, 80, 60, 100);
 
-(Geen extra notities vermeld)
+          p.fill(fillCol);
+          p.stroke(strokeCol);
+
+          p.beginShape();
+          let currentT = 0;
+          let speedMod = 0.1 + p.noise(layer * 0.3, seed * 0.2) * 0.1;
+          for (let i = 0; i < 500; i++) {
+            let r = 0.5 * i + p.noise(i * 0.01, layer * 0.5) * 20;
+            let x = r * p.cos(currentT);
+            let y = r * p.sin(currentT);
+            p.vertex(x, y);
+            currentT += speedMod + p.noise(i * 0.01, t + layer * 10) * 0.05;
+          }
+          p.endShape();
+        }
+      }
+```
+
 
 ---
 
