@@ -310,6 +310,55 @@ function createThumbnails() {
 - Background verwijderen.
 - Grotere tekst op homepagina.
 
+
+### Detail page,
+Ik heb later verder mogen itereren op de detail page. Daarbij heb ik ook aan responsibility gedacht:
+
+```css @media (max-width: 600px) {
+  .textContainer {
+    justify-content: start;
+  }
+
+  .threeImageContainer {
+    flex-direction: column;
+  }
+
+  .topSectie {
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .artImage {
+    width: 100%;
+    opacity: 50%;
+  }
+
+  .description {
+    position: absolute;
+  }
+
+
+
+
+  .threeImageContainer img {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    object-fit: cover;
+
+  }
+
+
+
+
+}
+```
+
+
+
+
+
 ---
 ## week 4
 ### 4 juni – Gesprek met Cyd
