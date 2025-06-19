@@ -39,6 +39,11 @@
 
 ### Dinsdag 13 mei – Eerste Meeting met Opdrachtgever
 
+
+
+<img width="412" alt="Scherm_afbeelding 2025-05-13 om 14 20 08" src="https://github.com/user-attachments/assets/70f3769b-7226-4e25-8dc9-89118152062a" />
+<img width="412" alt="Scherm_afbeelding 2025-05-13 om 14 20 01" src="https://github.com/user-attachments/assets/932193e7-cc7f-4aba-abeb-7f5a06a1d3a0" />
+
 #### Bevindingen
 - Data nog niet in WordPress.
 - Minimaal 10 kunstenaars weergeven.
